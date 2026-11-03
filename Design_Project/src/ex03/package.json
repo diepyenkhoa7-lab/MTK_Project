@@ -1,0 +1,9 @@
+{
+  "name": "ex03-observer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "javac -encoding UTF-8 -d ../../bin/ex03 *.java",
+    "dev": "chcp 65001 > NUL && npm run build && java -Dfile.encoding=UTF-8 -cp ../../bin/ex03 ex03.WeatherStation"
+  }
+}

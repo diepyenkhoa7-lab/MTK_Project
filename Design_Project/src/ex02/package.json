@@ -1,0 +1,9 @@
+{
+  "name": "ex02-duck",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "javac -encoding UTF-8 -d ../../bin/ex02 *.java",
+    "dev": "chcp 65001 > NUL && npm run build && java -Dfile.encoding=UTF-8 -cp ../../bin/ex02 ex02.DuckSimulator"
+  }
+}

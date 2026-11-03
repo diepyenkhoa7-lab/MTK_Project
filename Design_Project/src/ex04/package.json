@@ -1,0 +1,9 @@
+{
+  "name": "ex04-instrument-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "javac -encoding UTF-8 -d ../../bin/ex04 *.java",
+    "dev": "chcp 65001 > NUL && npm run build && java -Dfile.encoding=UTF-8 -cp ../../bin/ex04 ex04.InstrumentTester"
+  }
+}

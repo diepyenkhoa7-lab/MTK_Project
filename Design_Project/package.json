@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "javac -d bin src\\*.java",
-    "dev": "npm run build && java -cp bin App"
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"$files = @(); $files += Get-ChildItem -Path src/App.java -ErrorAction SilentlyContinue; $files += Get-ChildItem -Path src/ex01 -Recurse -Filter *.java; $files += Get-ChildItem -Path src/ex02 -Recurse -Filter *.java; $files += Get-ChildItem -Path src/ex03 -Recurse -Filter *.java; $files += Get-ChildItem -Path src/ex04 -Recurse -Filter *.java; javac -encoding UTF-8 -d bin $files.FullName\"",
+    "dev": "chcp 65001 > NUL && npm run build && java -Dfile.encoding=UTF-8 -cp bin App"
   }
 }
